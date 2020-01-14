@@ -1,7 +1,7 @@
 1. Drive base - perimeter defined, pneumatic wheels, 4 motors?, 2 CIM encoders
 1. Acquisition - prototyped with what was in the shop - need 2 inch mecanums. CAD has shown that we will need an over the bumper gather that will work for floor and high load. 1 rotation motor with encoder, 1 roller motor, orientation pin cylinder
-  1. Issues - rotary orientation needs to have 3 positions: top within the frame, mid - for upper load and bottom for floor.(floor needs to be float to bring cell in.
-  1. Found from CAD that we need to go over the bumper.
+   1. Issues - rotary orientation needs to have 3 positions: top within the frame, mid - for upper load and bottom for floor.(floor needs to be float to bring cell in.
+   1. Found from CAD that we need to go over the bumper.
 1. Orientation/storage -  in process of making prototype. uses 1 motor with (encoder?)[prototype is using a snow blower motor because of the slow speed - is used would be nice to have a new snow blower motor with a hex shaft], pitch sensor, power cell present sensor at shooter[Adafruit has a IR cross beam sensor for $7 with a mounting hole], present sensor at storage entrance.
   1. Issues - how well we can load the storage plate
   1. Issues - Rotation motor - snow blower[fits under the plate] or motor with encoder[room issue]
